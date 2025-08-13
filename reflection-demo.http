@@ -1,0 +1,83 @@
+###
+
+GET http://localhost:8080/api/reflection/declared-fields
+
+###
+
+GET http://localhost:8080/api/reflection/private-fields
+
+###
+
+GET http://localhost:8080/api/reflection/public-fields
+
+###
+
+GET http://localhost:8080/api/reflection/protected-fields
+
+###
+
+GET http://localhost:8080/api/reflection/static-fields
+
+###
+
+GET http://localhost:8080/api/reflection/final-fields
+
+###
+
+GET http://localhost:8080/api/reflection/annotated-fields
+
+###
+
+GET http://localhost:8080/api/reflection/declared-methods
+
+###
+
+GET http://localhost:8080/api/reflection/public-methods
+
+###
+
+GET http://localhost:8080/api/reflection/protected-methods
+
+###
+
+GET http://localhost:8080/api/reflection/private-methods
+
+###
+
+GET http://localhost:8080/api/reflection/annotated-methods
+
+###
+
+GET http://localhost:8080/api/reflection/run-method
+
+###
+
+GET http://localhost:8080/api/reflection/class-name
+
+###
+
+GET http://localhost:8080/api/reflection/package-name
+
+###
+
+GET http://localhost:8080/api/reflection/super-class-name
+
+###
+
+GET http://localhost:8080/api/reflection/interfaces
+
+###
+
+GET http://localhost:8080/api/reflection/modifiers
+
+###
+
+GET http://localhost:8080/api/reflection/annotations
+
+###
+
+GET http://localhost:8080/api/reflection/constructors
+
+###
+
+GET http://localhost:8080/api/reflection/is-annotated-with
